@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detail Produk | Loka Rasa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                LOKA <span>RASA.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="shop.html" class="active">Produk</a></li>
+                <li>
+                    <a href="checkout.html">
+                        Keranjang (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main class="detail-page">
+
+        <!-- BREADCRUMB -->
+        <div class="breadcrumb">
+            <a href="index.html">Beranda</a>
+            <span>/</span>
+            <a href="shop.html">Produk</a>
+            <span>/</span>
+            <span>Detail Produk</span>
+        </div>
+
+
+        <!-- DETAIL PRODUK -->
+        <section class="product-detail-container">
+
+            <!-- FOTO PRODUK -->
+            <div class="detail-image-wrapper">
+
+                <div class="detail-img" id="detail-icon">
+                    🥟
+                </div>
+
+                <div class="detail-image-caption">
+                    LOKA RASA • HOMEMADE FROZEN FOOD
+                </div>
+
+            </div>
+
+
+            <!-- INFORMASI PRODUK -->
+            <div class="detail-information">
+
+                <span class="detail-category">
+                    SPECIAL MENU
+                </span>
+
+                <h1 id="detail-title">
+                    Nama Produk
+                </h1>
+
+                <div class="detail-rating">
+                    <span>★★★★★</span>
+                    <small>Menu pilihan Loka Rasa</small>
+                </div>
+
+                <div class="detail-price" id="detail-price">
+                    Rp 0
+                </div>
+
+                <div class="detail-divider"></div>
+
+                <h3>Tentang Produk</h3>
+
+                <p id="detail-desc" class="detail-description">
+                    Dibuat secara higienis menggunakan
+                    bahan-bahan pilihan berkualitas.
+                    Perpaduan rasa gurih dan lezat
+                    yang cocok untuk menemani waktu santaimu.
+                </p>
+
+
+                <!-- KEUNGGULAN -->
+                <div class="detail-features">
+
+                    <div>
+                        <span>✦</span>
+                        <p>Bahan Pilihan</p>
+                    </div>
+
+                    <div>
+                        <span>♡</span>
+                        <p>Dibuat dengan Cinta</p>
+                    </div>
+
+                    <div>
+                        <span>❋</span>
+                        <p>Praktis Dinikmati</p>
+                    </div>
+
+                </div>
+
+
+                <!-- TOMBOL -->
+                <div class="detail-actions">
+
+                    <button
+                        class="btn btn-primary detail-buy"
+                        onclick="tambahKeKeranjang()">
+
+                        + Tambah ke Keranjang
+
+                    </button>
+
+                    <a href="shop.html" class="btn btn-outline">
+                        ← Kembali ke Produk
+                    </a>
+
+                </div>
+
+                <p class="detail-note">
+                    ✦ Terima kasih telah memilih Loka Rasa.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMASI TAMBAHAN -->
+        <section class="detail-bottom">
+
+            <span>WHY LOKA RASA?</span>
+
+            <h2>
+                Kelezatan dalam Setiap Gigitan.
+            </h2>
+
+            <p>
+                Kami percaya bahwa makanan lezat dapat
+                membuat momen sederhana menjadi lebih istimewa.
+                Nikmati pilihan camilan Loka Rasa bersama orang tersayang.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>LOKA <span>RASA.</span></h2>
+
+        <p>Homemade Frozen Food</p>
+
+        <p class="copyright">
+            © 2026 Loka Rasa. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

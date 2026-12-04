@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Loka Rasa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                LOKA <span>RASA.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="shop.html">Produk</a></li>
+                <li>
+                    <a href="checkout.html" class="active">
+                        Keranjang (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main class="checkout-page">
+
+        <!-- JUDUL CHECKOUT -->
+        <section class="checkout-hero">
+
+            <span>YOUR SHOPPING CART</span>
+
+            <h1>
+                Hampir Jadi
+                <i>Milikmu.</i>
+            </h1>
+
+            <p>
+                Satu langkah lagi untuk menikmati
+                kelezatan dari Loka Rasa.
+            </p>
+
+        </section>
+
+
+        <!-- CHECKOUT CONTENT -->
+        <section class="checkout-container">
+
+
+            <!-- KERANJANG -->
+            <div class="cart-box">
+
+                <div class="checkout-heading">
+
+                    <div>
+                        <span>01 / PESANAN</span>
+                        <h2>Keranjang Belanja</h2>
+                    </div>
+
+                    <a href="shop.html" class="continue-shopping">
+                        + Tambah Produk
+                    </a>
+
+                </div>
+
+
+                <div id="cart-items-list" class="cart-items">
+
+                    <div class="empty-cart">
+                        <span>♡</span>
+                        <h3>Keranjangmu Masih Kosong</h3>
+                        <p>
+                            Yuk, temukan camilan favoritmu
+                            dan tambahkan ke keranjang.
+                        </p>
+
+                        <a href="shop.html" class="btn btn-primary">
+                            Lihat Produk →
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="cart-summary">
+
+                    <div class="summary-row">
+                        <span>Total Pesanan</span>
+
+                        <strong id="cart-total">
+                            Rp 0
+                        </strong>
+                    </div>
+
+                    <p>
+                        ✦ Terima kasih telah memilih Loka Rasa.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORM PEMESANAN -->
+            <div class="form-box">
+
+                <div class="checkout-heading">
+
+                    <div>
+                        <span>02 / INFORMASI</span>
+                        <h2>Data Pemesan</h2>
+                    </div>
+
+                </div>
+
+
+                <p class="form-intro">
+                    Lengkapi informasi berikut agar pesananmu
+                    dapat kami proses dengan baik.
+                </p>
+
+
+                <form
+                    id="checkout-form"
+                    onsubmit="prosesCheckout(event)"
+                >
+
+                    <div class="form-group">
+
+                        <label for="nama">
+                            Nama Lengkap
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nama"
+                            required
+                            placeholder="Contoh: Athallah Assyarif"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="telepon">
+                            Nomor WhatsApp
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telepon"
+                            required
+                            placeholder="Contoh: 08123456789"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="alamat">
+                            Alamat Pengiriman
+                        </label>
+
+                        <textarea
+                            id="alamat"
+                            rows="4"
+                            required
+                            placeholder="Masukkan alamat lengkap pengiriman..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="checkout-info">
+
+                        <span>♡</span>
+
+                        <p>
+                            Pastikan data pemesanan sudah benar
+                            sebelum mengirimkan pesanan.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary checkout-submit"
+                    >
+                        Buat Pesanan Sekarang →
+                    </button>
+
+                    <a href="shop.html" class="back-shopping">
+                        ← Kembali Belanja
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM PROMO -->
+        <section class="checkout-bottom">
+
+            <span>LOKA RASA</span>
+
+            <h2>
+                Terima Kasih Telah Memilih Kami.
+            </h2>
+
+            <p>
+                Semoga setiap gigitan membawa kebahagiaan
+                untukmu dan orang tersayang.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>LOKA <span>RASA.</span></h2>
+
+        <p>Homemade Frozen Food</p>
+
+        <p class="copyright">
+            © 2026 Loka Rasa. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
